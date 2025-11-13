@@ -1,14 +1,7 @@
-:root {
-  --bg: #0b1020;
-  --panel: #121931;
-  --text: #eaf0ff;
-  --muted: #a0a7c4;
-  --accent: #7aa2ff;
-}
-
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   background-color: #121931;
