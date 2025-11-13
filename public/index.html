@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Local Gemini Client</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>✨ Samar's Local Gemini Chat Bot ✨</h1>
+
+    <form id="ask-form">
+      <label for="prompt">Enter your question or prompt:</label>
+      <textarea id="prompt" name="prompt" rows="6" placeholder="prompt" required></textarea>
+      <button type="submit" id="ask-btn">Ask Gemini</button>
+    </form>
+
+    <section id="result" class="card hidden">
+      <h2>Response</h2>
+      <pre id="responseText"></pre>
+    </section>
+
+    <footer>
+      <small>
+        CSC 317 Midterm
+      </small>
+    </footer>
+  </main>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
